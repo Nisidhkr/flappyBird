@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           prefWidth="360"
+           prefHeight="640"
+           stylesheets="@../css/theme.css">
+
+    <VBox spacing="20"
+          alignment="CENTER"
+          styleClass="glass-card"
+          maxWidth="340"
+          maxHeight="580">
+        <padding>
+            <Insets top="30" right="20" bottom="30" left="20"/>
+        </padding>
+
+        <Label text="LEADERBOARD"
+               styleClass="title-medium"/>
+
+        <Label fx:id="statusLabel"
+               styleClass="status-info"/>
+
+        <ListView fx:id="leaderboardList"
+                  styleClass="list-view"
+                  prefHeight="350"
+                  prefWidth="300"/>
+
+        <Button fx:id="refreshButton"
+                text="REFRESH"
+                styleClass="btn-secondary"
+                prefWidth="200"
+                prefHeight="40"/>
+
+        <Button fx:id="backButton"
+                text="BACK"
+                styleClass="btn-secondary"
+                prefWidth="200"
+                prefHeight="40"/>
+
+    </VBox>
+
+</StackPane>

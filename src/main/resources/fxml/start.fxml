@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           prefWidth="360"
+           prefHeight="640"
+           stylesheets="@../css/theme.css">
+
+    <VBox spacing="25"
+          alignment="CENTER"
+          styleClass="glass-card"
+          maxWidth="320"
+          maxHeight="500">
+        <padding>
+            <Insets top="40" right="30" bottom="40" left="30"/>
+        </padding>
+
+        <Label text="FLAPPY BIRD"
+               styleClass="title-large"/>
+
+        <TextField fx:id="nameField"
+                   promptText="Enter player name"
+                   styleClass="input-field"
+                   maxWidth="250"
+                   prefHeight="45"/>
+
+        <ComboBox fx:id="difficultyBox"
+                  styleClass="combo-box"
+                  maxWidth="250"
+                  prefHeight="45"/>
+
+        <Button text="START GAME"
+                fx:id="startButton"
+                styleClass="btn-primary"
+                maxWidth="250"
+                prefHeight="50"/>
+
+    </VBox>
+
+</StackPane>

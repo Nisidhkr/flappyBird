@@ -1,0 +1,367 @@
+/* ============================================
+   Flappy Bird FX - Modern Glassmorphism Theme
+   ============================================ */
+
+/* Root Variables */
+.root {
+    -fx-font-family: 'Segoe UI', 'Arial', sans-serif;
+    -fx-background-color: transparent;
+}
+
+/* ============================================
+   Glass Card / Panel Styles
+   ============================================ */
+.glass-card {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 20, 0, 0, 5);
+    -fx-padding: 30px;
+}
+
+.glass-panel {
+    -fx-background-color: rgba(0, 0, 0, 0.7);
+    -fx-background-radius: 25px;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 30, 0, 0, 8);
+    -fx-padding: 40px;
+}
+
+/* ============================================
+   Title Styles
+   ============================================ */
+.title-large {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 10, 0, 0, 2);
+    -fx-letter-spacing: 2px;
+}
+
+.title-medium {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 8, 0, 0, 2);
+}
+
+.title-small {
+    -fx-font-size: 20px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ============================================
+   Button Styles
+   ============================================ */
+.btn-primary {
+    -fx-background-color: linear-gradient(to bottom, #667eea 0%, #764ba2 100%);
+    -fx-background-radius: 25px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 40px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 15, 0, 0, 3);
+}
+
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(to bottom, #764ba2 0%, #667eea 100%);
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.7), 20, 0, 0, 5);
+}
+
+.btn-primary:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.4), 10, 0, 0, 2);
+}
+
+.btn-secondary {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 20px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 30px;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1px;
+    -fx-border-radius: 20px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 2);
+}
+
+.btn-secondary:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 12, 0, 0, 3);
+}
+
+.btn-secondary:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 8, 0, 0, 1);
+}
+
+.btn-pause {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-background-radius: 15px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 16px;
+    -fx-border-color: rgba(255, 255, 255, 0.4);
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 8, 0, 0, 2);
+}
+
+.btn-pause:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.35);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 10, 0, 0, 3);
+}
+
+.btn-pause:pressed {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 6, 0, 0, 1);
+}
+
+/* ============================================
+   Input Field Styles
+   ============================================ */
+.input-field {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 15px;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 20px;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 8, 0, 0, 2);
+}
+
+.input-field:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-border-color: rgba(102, 126, 234, 0.8);
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(102, 126, 234, 0.5), 15, 0, 0, 3);
+}
+
+/* ============================================
+   ComboBox / Dropdown Styles
+   ============================================ */
+.combo-box {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-background-radius: 15px;
+    -fx-border-color: rgba(255, 255, 255, 0.3);
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 8, 0, 0, 2);
+}
+
+.combo-box:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+}
+
+.combo-box:focused {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-border-color: rgba(102, 126, 234, 0.8);
+    -fx-border-width: 2px;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 8px 15px;
+}
+
+.combo-box .list-view {
+    -fx-background-color: rgba(30, 30, 30, 0.95);
+    -fx-background-radius: 10px;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: rgba(102, 126, 234, 0.5);
+}
+
+.combo-box .list-cell:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.7);
+}
+
+/* ============================================
+   Label Styles
+   ============================================ */
+.label-score {
+    -fx-font-size: 48px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.6), 15, 0, 0, 3);
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-background-radius: 15px;
+    -fx-padding: 15px 25px;
+}
+
+.label-hud {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.5), 12, 0, 0, 2);
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+    -fx-background-radius: 12px;
+    -fx-padding: 10px 20px;
+}
+
+.label-default {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+}
+
+/* ============================================
+   ListView Styles
+   ============================================ */
+.list-view {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 15px;
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-border-radius: 15px;
+    -fx-padding: 10px;
+}
+
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-padding: 12px 15px;
+    -fx-border-color: rgba(255, 255, 255, 0.1);
+    -fx-border-width: 0 0 1 0;
+}
+
+.list-view .list-cell:filled:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-background-radius: 8px;
+}
+
+.list-view .list-cell:filled:selected {
+    -fx-background-color: rgba(102, 126, 234, 0.3);
+    -fx-background-radius: 8px;
+}
+
+.list-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 10px;
+}
+
+.list-view .scroll-bar:vertical .track {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 5px;
+}
+
+.list-view .scroll-bar:vertical .thumb {
+    -fx-background-color: rgba(255, 255, 255, 0.3);
+    -fx-background-radius: 5px;
+}
+
+.list-view .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* ============================================
+   Overlay Styles
+   ============================================ */
+.overlay-dark {
+    -fx-background-color: rgba(0, 0, 0, 0.75);
+}
+
+/* ============================================
+   Difficulty Badge Styles
+   ============================================ */
+.badge-easy {
+    -fx-background-color: rgba(76, 175, 80, 0.3);
+    -fx-background-radius: 12px;
+    -fx-text-fill: #4CAF50;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-border-color: rgba(76, 175, 80, 0.5);
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+
+.badge-medium {
+    -fx-background-color: rgba(255, 152, 0, 0.3);
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FF9800;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-border-color: rgba(255, 152, 0, 0.5);
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+
+.badge-hard {
+    -fx-background-color: rgba(244, 67, 54, 0.3);
+    -fx-background-radius: 12px;
+    -fx-text-fill: #F44336;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-border-color: rgba(244, 67, 54, 0.5);
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+
+/* ============================================
+   Status Label Styles
+   ============================================ */
+.status-success {
+    -fx-text-fill: #4CAF50;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.status-warning {
+    -fx-text-fill: #FF9800;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.status-error {
+    -fx-text-fill: #F44336;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.status-info {
+    -fx-text-fill: #2196F3;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+/* ============================================
+   VBox / Container Styles
+   ============================================ */
+.container-center {
+    -fx-alignment: center;
+    -fx-spacing: 20px;
+}
+
+.container-spacing-large {
+    -fx-spacing: 30px;
+}
+
+.container-spacing-medium {
+    -fx-spacing: 20px;
+}
+
+.container-spacing-small {
+    -fx-spacing: 10px;
+}
